@@ -75,7 +75,8 @@ The dashboard enables stakeholders to monitor business performance, identify gro
 
 ## Dashboard Preview
 
-(Add dashboard screenshot here)
+<img width="1318" height="856" alt="Screenshot 2026-06-17 165609" src="https://github.com/user-attachments/assets/da016826-a26a-4f1f-a237-7975a7d380f1" />
+
 
 ## Author
 
